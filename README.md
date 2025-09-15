@@ -34,10 +34,10 @@ _(Alt text: Preview image of the school timetable showing weekdays, time slots, 
 
 ## File Structure
 
-│
-├── index.html # Main HTML file
-├── style.css # CSS stylesheet
-├── README.md # Project documentation
+│<br>
+├── index.html # Main HTML file<br>
+├── style.css # CSS stylesheet<br>
+├── README.md # Project documentation<br>
 └── timetable_preview.png # Screenshot of the timetable
 
 ## ♿ Accessibility Considerations
@@ -59,3 +59,4 @@ _(Alt text: Preview image of the school timetable showing weekdays, time slots, 
 ## Author
 
 Esther Sunday
+
